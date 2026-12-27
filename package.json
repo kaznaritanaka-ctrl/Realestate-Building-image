@@ -7,7 +7,7 @@
     "test": "node --test --experimental-strip-types engine/*.test.ts src/*.test.ts src/inherit/*.test.ts worker/*.test.ts"
   },
   "devDependencies": {
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "esbuild": "^0.28.2",
     "typescript": "^5.9.3"
   },
@@ -18,6 +18,6 @@
     "pbf": "^4.0.2",
     "pmtiles": "^4.5.0",
     "polygon-clipping": "^0.15.7",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   }
 }
